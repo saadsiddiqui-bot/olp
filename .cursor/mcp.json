@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "google_workspace": {
+      "url": "https://bolt-pint-workspace-mcp.internal-tooling-euc-1-prima.tooling.boltint.net/mcp",
+      "headers": {
+        "Accept": "application/json, text/event-stream"
+      }
+    },
+    "google_workspace_write": {
+      "url": "https://bolt-pint-workspace-mcp-write.internal-tooling-euc-1-prima.tooling.boltint.net/mcp",
+      "headers": {
+        "Accept": "application/json, text/event-stream"
+      }
+    }
+  }
+}
